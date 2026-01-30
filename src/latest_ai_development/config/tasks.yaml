@@ -1,0 +1,20 @@
+# src/latest_ai_development/config/tasks.yaml
+research_task:
+  description: >
+    Without using the web, produce a clear overview of {topic} and the main concepts,
+    limits, and recent trends you know. Be explicit when you're unsure.
+  expected_output: >
+    A list with 10 bullet points of the most relevant information about {topic}
+  agent: researcher
+
+reporting_task:
+  description: >
+    Write a clean markdown report in French.
+    Use ONLY markdown headings (#, ##, ###), bullet lists, and short paragraphs.
+    No bold titles like **Title**, no underline headings (==== or ----).
+    Include: Introduction, Définition, Données d'entraînement, Architecture, Usages,
+    Limites, Tendances récentes, Métriques d'évaluation, Défis, Éthique, Conclusion.
+  expected_output: >
+    A clean markdown report.
+  agent: reporting_analyst
+  output_file: report.md
